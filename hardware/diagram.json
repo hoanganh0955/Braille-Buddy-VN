@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "author": "BrailleBuddy VN IoT v2",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 75,
+      "left": 270,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnD1",
+      "top": 65,
+      "left": 25,
+      "attrs": {
+        "color": "green",
+        "label": "D1",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnD2",
+      "top": 125,
+      "left": 25,
+      "attrs": {
+        "color": "green",
+        "label": "D2",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnD3",
+      "top": 185,
+      "left": 25,
+      "attrs": {
+        "color": "green",
+        "label": "D3",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnD4",
+      "top": 65,
+      "left": 140,
+      "attrs": {
+        "color": "green",
+        "label": "D4",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnD5",
+      "top": 125,
+      "left": 140,
+      "attrs": {
+        "color": "green",
+        "label": "D5",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnD6",
+      "top": 185,
+      "left": 140,
+      "attrs": {
+        "color": "green",
+        "label": "D6",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnHOC",
+      "top": 420,
+      "left": 35,
+      "attrs": {
+        "color": "blue",
+        "label": "HOC",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnLUYEN",
+      "top": 420,
+      "left": 135,
+      "attrs": {
+        "color": "blue",
+        "label": "LUYEN",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btnGUI",
+      "top": 420,
+      "left": 235,
+      "attrs": {
+        "color": "blue",
+        "label": "GUI",
+        "key": ""
+      }
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 325,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 350,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ssd1306",
+      "id": "oled",
+      "top": -80,
+      "left": 550,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "statusLed",
+      "top": 220,
+      "left": 570,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "ledResistor",
+      "top": 270,
+      "left": 560,
+      "attrs": {
+        "value": "1000"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "title",
+      "top": 0,
+      "left": 250,
+      "attrs": {
+        "text": "BrailleBuddy VN v2 - GPIO Revision 9.2 wiring reference only"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "i2sMap",
+      "top": 390,
+      "left": 520,
+      "attrs": {
+        "text": "MAX98357A: DIN GPIO18 / BCLK GPIO8 / LRC GPIO6 (logic analyzer reference)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "note",
+      "top": 490,
+      "left": 400,
+      "attrs": {
+        "text": "USB computer power: HW-131 disconnected from ESP32 5V. Common GND, active LOW buttons. INMP441 removed. Wokwi does not validate power, audio or hardware."
+      }
+    }
+  ],
+  "connections": [
+    [
+      "btnD1:1.l",
+      "esp:39",
+      "green",
+      []
+    ],
+    [
+      "btnD1:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnD2:1.l",
+      "esp:40",
+      "green",
+      []
+    ],
+    [
+      "btnD2:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnD3:1.l",
+      "esp:41",
+      "green",
+      []
+    ],
+    [
+      "btnD3:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnD4:1.l",
+      "esp:42",
+      "green",
+      []
+    ],
+    [
+      "btnD4:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnD5:1.l",
+      "esp:2",
+      "green",
+      []
+    ],
+    [
+      "btnD5:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnD6:1.l",
+      "esp:1",
+      "green",
+      []
+    ],
+    [
+      "btnD6:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnHOC:1.l",
+      "esp:15",
+      "green",
+      []
+    ],
+    [
+      "btnHOC:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnLUYEN:1.l",
+      "esp:16",
+      "green",
+      []
+    ],
+    [
+      "btnLUYEN:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "btnGUI:1.l",
+      "esp:17",
+      "green",
+      []
+    ],
+    [
+      "btnGUI:2.l",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "sd:SCK",
+      "esp:10",
+      "blue",
+      []
+    ],
+    [
+      "sd:MISO",
+      "esp:12",
+      "blue",
+      []
+    ],
+    [
+      "sd:MOSI",
+      "esp:11",
+      "blue",
+      []
+    ],
+    [
+      "sd:CS",
+      "esp:9",
+      "blue",
+      []
+    ],
+    [
+      "sd:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "sd:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "logic:D0",
+      "esp:8",
+      "orange",
+      []
+    ],
+    [
+      "logic:D1",
+      "esp:6",
+      "orange",
+      []
+    ],
+    [
+      "logic:D2",
+      "esp:18",
+      "orange",
+      []
+    ],
+    [
+      "oled:SDA",
+      "esp:4",
+      "blue",
+      []
+    ],
+    [
+      "oled:SCL",
+      "esp:5",
+      "blue",
+      []
+    ],
+    [
+      "oled:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "oled:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:7",
+      "ledResistor:1",
+      "green",
+      []
+    ],
+    [
+      "ledResistor:2",
+      "statusLed:A",
+      "green",
+      []
+    ],
+    [
+      "statusLed:C",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

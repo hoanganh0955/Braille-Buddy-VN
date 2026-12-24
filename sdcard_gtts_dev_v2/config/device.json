@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "locale": "vi-VN",
+  "spi_clock_hz": 4000000,
+  "microphone_required": false
+}

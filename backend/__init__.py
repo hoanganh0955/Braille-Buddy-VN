@@ -1,0 +1,1 @@
+"""BrailleBuddy VN backend foundation."""

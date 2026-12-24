@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "note": "Bổ sung cho gói thử gTTS; không thay 73 tệp hiện có. HUMAN_REVIEW_PENDING.",
+  "texts": {
+    "/audio/system/settings.wav": "Chế độ cài đặt. Giữ nút Học hai giây để đổi mã PIN. Giữ nút Luyện tập hai giây để về trang chủ.",
+    "/audio/system/auto_lock.wav": "Máy đã tự khóa. Hãy nhập mã PIN để mở khóa.",
+    "/audio/system/unlocked.wav": "Đã mở khóa.",
+    "/audio/system/pin_checking.wav": "Đang kiểm tra mã PIN. Vui lòng chờ.",
+    "/audio/system/practice_empty.wav": "Bạn chưa học chữ nào. Hãy bấm nút Học để chọn bài học trước.",
+    "/audio/lessons/lesson01_select.wav": "Bài một. Bấm Gửi để chọn.",
+    "/audio/lessons/lesson02_select.wav": "Bài hai. Bấm Gửi để chọn.",
+    "/audio/lessons/lesson03_select.wav": "Bài ba. Bấm Gửi để chọn.",
+    "/audio/lessons/lesson04_select.wav": "Bài bốn. Bấm Gửi để chọn.",
+    "/audio/lessons/lesson05_select.wav": "Bài năm. Bấm Gửi để chọn.",
+    "/audio/lessons/lesson06_select.wav": "Bài sáu. Bấm Gửi để chọn.",
+    "/audio/system/pin_new.wav": "Mã cũ đúng. Hãy nhập mã PIN mới gồm sáu chữ số.",
+    "/audio/system/pin_mismatch.wav": "Hai mã PIN không khớp. Hãy nhập lại mã mới.",
+    "/audio/system/pin_changed.wav": "Đã đổi mã PIN.",
+    "/audio/system/reset_warning.wav": "Cảnh báo. Đặt lại mã PIN sẽ xóa Wi-Fi, kết nối máy chủ và tin nhắn nháp. Tiến độ học được giữ lại. Để xác nhận, hãy thả tay, rồi giữ lại cả ba nút trong ba giây. Để hủy, hãy bấm một nút chấm.",
+    "/audio/system/reset_cancelled.wav": "Đã hủy. Mã PIN không thay đổi.",
+    "/audio/system/reset_done.wav": "Đã xóa mã PIN. Máy sẽ khởi động lại.",
+    "/audio/system/space.wav": "Dấu cách.",
+    "/audio/system/erased.wav": "Đã xóa.",
+    "/audio/system/tone_huyen.wav": "Dấu huyền.",
+    "/audio/system/tone_sac.wav": "Dấu sắc.",
+    "/audio/system/tone_hoi.wav": "Dấu hỏi.",
+    "/audio/system/tone_nga.wav": "Dấu ngã.",
+    "/audio/system/tone_nang.wav": "Dấu nặng.",
+    "/audio/system/contact_chosen.wav": "Đã chọn người nhận. Hãy soạn tin, rồi giữ nút Gửi.",
+    "/audio/system/reset_warning_wifi_kept.wav": "Cảnh báo. Đặt lại mã PIN sẽ xóa kết nối máy chủ và tin nhắn nháp. Wi-Fi và tiến độ học được giữ lại. Để xác nhận, hãy thả tay, rồi giữ lại cả ba nút trong ba giây. Để hủy, hãy bấm một nút chấm."
+  }
+}

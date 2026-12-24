@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "approval_status": "SOURCE_VERIFIED",
+  "punctuation": {
+    "?": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "26"
+      ],
+      "cells": [
+        34
+      ],
+      "unicode_braille": [
+        "⠢"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "!": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "235"
+      ],
+      "cells": [
+        22
+      ],
+      "unicode_braille": [
+        "⠖"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    ",": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "2"
+      ],
+      "cells": [
+        2
+      ],
+      "unicode_braille": [
+        "⠂"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    ";": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "23"
+      ],
+      "cells": [
+        6
+      ],
+      "unicode_braille": [
+        "⠆"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    ":": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "25"
+      ],
+      "cells": [
+        18
+      ],
+      "unicode_braille": [
+        "⠒"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "-": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "36"
+      ],
+      "cells": [
+        36
+      ],
+      "unicode_braille": [
+        "⠤"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    ".": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "256"
+      ],
+      "cells": [
+        50
+      ],
+      "unicode_braille": [
+        "⠲"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "/": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "34"
+      ],
+      "cells": [
+        12
+      ],
+      "unicode_braille": [
+        "⠌"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    }
+  },
+  "capitalization": {
+    "initial": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "46"
+      ],
+      "cells": [
+        40
+      ],
+      "unicode_braille": [
+        "⠨"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 5 (trang văn bản 3)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "all_letters": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "456"
+      ],
+      "cells": [
+        56
+      ],
+      "unicode_braille": [
+        "⠸"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 6 (trang văn bản 4)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    }
+  },
+  "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf"
+}

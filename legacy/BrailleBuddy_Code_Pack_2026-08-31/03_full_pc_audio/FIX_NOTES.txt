@@ -1,0 +1,71 @@
+BrailleBuddy JP PC Audio v9 - FIX NOTES
+=========================================
+
+1. COM/startup freeze
+- Added PC -> ESP32 `audio_started` acknowledgement.
+- Missing AUDIO/TONE request is retried quickly (~1.8 s) instead of waiting
+  up to 120 s twice.
+- Initial PC wait reduced to 3 s.
+- Buttons already LOW during startup are ignored until released, preventing
+  a delayed phantom long-press that can jump into Study.
+
+2. Lesson selection
+- Every fresh Study mode selection starts at lesson 1.
+- Study: next lesson, wraps 10 -> 1.
+- Practice while in lesson picker: previous lesson, wraps 1 -> 10.
+- Send: confirm selected lesson.
+
+3. Study / Practice mode audio
+- First mode selected after boot/reset: *_intro.wav.
+- Every later mode selection: switch_*.wav.
+- Study -> Practice now always plays switch_practice.wav before entering
+  Practice (or before no_learned_items.wav if there are no learned items).
+- Returning-user Practice now selects Practice mode instead of jumping to a
+  previous Study lesson.
+
+4. Compatibility
+- Use the FIX firmware and FIX braille_cli.py together.
+
+5. FIX2 - ghost input after startup audio
+- The previous LOW-at-begin guard was not enough: a pin could change while
+  waitForPc()/WELCOME_BACK/POWER_ON were blocking and then be interpreted as a
+  fresh press after the blocking call returned.
+- After startup audio, firmware now discards latched Practice input, resyncs all
+  three control buttons, and requires Practice/Study/Send to remain HIGH for
+  250 ms before physical buttons are armed.
+- Serial CLI remains usable immediately.
+- `study`, `hold_study`, and `practice` now print the current state before the
+  action, e.g. `[CLI] practice | state=再開方法を選択中`. This makes any future
+  unexpected lesson-navigation state directly visible.
+
+
+FIX3 - CLI session reset / stale lesson10 fix
+==============================================
+- Opening braille_cli.py now sends pc_session_start before the reader begins.
+- Host serial input buffer is cleared once on open so a queued old AUDIO|lesson10_title.wav is not replayed.
+- ESP32 treats pc_session_start as a new interaction session and aborts a blocking WAV from the previous CLI process.
+- Volatile UI state resets to HOME and selectedLesson=1; learned progress is NOT erased.
+- First mode chosen after each CLI open uses *_intro.wav; subsequent mode changes in that same session use switch_*.wav.
+
+
+FIX4 - TRUE Study <-> Practice mode switch
+===========================================
+- Replaced the old global "modeChosenOnce" decision with an explicit ActiveMode.
+- HOME -> Study: study_intro.wav, then Study lesson picker.
+- HOME -> Practice: practice_intro.wav, then Practice (only if learned items exist).
+- While actually studying (STUDY_WAIT_INPUT or LESSON_DECISION), pressing
+  Practice is a true cross-mode transition:
+    switch_practice.wav -> "モード切替：練習" -> Practice question.
+- While practising (PRACTICE_WAIT_INPUT), pressing Study is a true cross-mode
+  transition:
+    switch_study.wav -> "モード切替：学習" -> resume Study.
+- When Study is paused to enter Practice, the current Study item is saved.
+  Switching back resumes that exact Study item instead of replaying intro or
+  accidentally opening a fresh lesson selector.
+- If Practice was entered directly from HOME, Practice -> Study resumes from
+  nextStudyIndex (saved study progress).
+- In LESSON_SELECT, Practice intentionally remains "previous lesson" because
+  that screen uses Study=next, Practice=previous, Send=confirm.
+- If no character has been learned yet, Study -> Practice cannot be completed;
+  no_learned_items.wav plays and the device stays in Study.
+- `status` now also prints the logical mode: 未選択 / 学習 / 練習.

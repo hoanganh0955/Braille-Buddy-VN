@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "number": 5,
+  "letters": [
+    "q",
+    "r",
+    "s",
+    "t",
+    "u"
+  ],
+  "intro_audio": "/audio/lessons/lesson05_intro.wav"
+}

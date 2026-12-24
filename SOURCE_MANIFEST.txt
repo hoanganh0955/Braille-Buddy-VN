@@ -1,0 +1,1 @@
+Legacy and original requirements copied byte-for-byte from BrailleBuddy_Codex_Handoff.zip. CODEX_PROMPT.md replaced by v2 change request. Wokwi reference remains old; not a validated v2 diagram.

@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "approval_status": "SOURCE_VERIFIED",
+  "marks": {
+    "huyền": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "56"
+      ],
+      "cells": [
+        48
+      ],
+      "unicode_braille": [
+        "⠰"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 4 (trang văn bản 2)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "sắc": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "35"
+      ],
+      "cells": [
+        20
+      ],
+      "unicode_braille": [
+        "⠔"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 4 (trang văn bản 2)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "hỏi": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "26"
+      ],
+      "cells": [
+        34
+      ],
+      "unicode_braille": [
+        "⠢"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 4 (trang văn bản 2)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "ngã": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "36"
+      ],
+      "cells": [
+        36
+      ],
+      "unicode_braille": [
+        "⠤"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 4 (trang văn bản 2)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    },
+    "nặng": {
+      "status": "SOURCE_VERIFIED",
+      "dots": [
+        "6"
+      ],
+      "cells": [
+        32
+      ],
+      "unicode_braille": [
+        "⠠"
+      ],
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf",
+      "page": "PDF 4 (trang văn bản 2)",
+      "reviewer": "Đối chiếu bản quét nguồn; chưa có giáo viên phê duyệt",
+      "reviewed_at": "2026-12-09"
+    }
+  },
+  "placement_rules": [
+    {
+      "id": "vowel_only",
+      "page": "PDF 7 (trang văn bản 5)",
+      "rule": "Dấu thanh đứng trước phần vần khi tiếng không có phụ âm đầu."
+    },
+    {
+      "id": "with_initial",
+      "page": "PDF 7 (trang văn bản 5)",
+      "rule": "Dấu thanh đứng sau phụ âm đầu và trước phần vần."
+    },
+    {
+      "id": "qu",
+      "page": "PDF 7 (trang văn bản 5)",
+      "rule": "Viết qu, sau đó dấu thanh, rồi phần vần; lược u đầu phần vần."
+    },
+    {
+      "id": "gi",
+      "page": "PDF 7–8 (trang văn bản 5–6)",
+      "rule": "Vị trí dấu phụ thuộc phần vần bắt đầu bằng i hay không; xem ví dụ nguồn."
+    }
+  ],
+  "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/10/15-bgddt.signed.pdf"
+}

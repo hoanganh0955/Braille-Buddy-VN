@@ -1,0 +1,1089 @@
+[
+  {
+    "character": "A",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/a.wav",
+    "tts_input": "a",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "A",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/a.wav",
+    "tts_input": "a",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "A",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/a.wav",
+    "tts_input": "A",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ă",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/aw.wav",
+    "tts_input": "ă",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ă",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/aw.wav",
+    "tts_input": "ă",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ă",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/aw.wav",
+    "tts_input": "Ă",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Â",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/aa.wav",
+    "tts_input": "â",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Â",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/aa.wav",
+    "tts_input": "â",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Â",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/aa.wav",
+    "tts_input": "Â",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "B",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/b.wav",
+    "tts_input": "b",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "B",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/b.wav",
+    "tts_input": "b",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "B",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/b.wav",
+    "tts_input": "B",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "B",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/b.wav",
+    "tts_input": "bê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "C",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/c.wav",
+    "tts_input": "c",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "C",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/c.wav",
+    "tts_input": "c",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "C",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/c.wav",
+    "tts_input": "C",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "C",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/c.wav",
+    "tts_input": "xê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "D",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/d.wav",
+    "tts_input": "d",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "D",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/d.wav",
+    "tts_input": "d",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "D",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/d.wav",
+    "tts_input": "D",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "D",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/d.wav",
+    "tts_input": "dê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Đ",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/dd.wav",
+    "tts_input": "đ",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Đ",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/dd.wav",
+    "tts_input": "đ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Đ",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/dd.wav",
+    "tts_input": "Đ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Đ",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/dd.wav",
+    "tts_input": "đê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "E",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/e.wav",
+    "tts_input": "e",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "E",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/e.wav",
+    "tts_input": "e",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "E",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/e.wav",
+    "tts_input": "E",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ê",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/ee.wav",
+    "tts_input": "ê",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ê",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/ee.wav",
+    "tts_input": "ê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ê",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/ee.wav",
+    "tts_input": "Ê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "G",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/g.wav",
+    "tts_input": "g",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "G",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/g.wav",
+    "tts_input": "g",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "G",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/g.wav",
+    "tts_input": "G",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "G",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/g.wav",
+    "tts_input": "giê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "H",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/h.wav",
+    "tts_input": "h",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "H",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/h.wav",
+    "tts_input": "h",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "H",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/h.wav",
+    "tts_input": "H",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "H",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/h.wav",
+    "tts_input": "hát",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "I",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/i.wav",
+    "tts_input": "i",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "I",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/i.wav",
+    "tts_input": "i",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "I",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/i.wav",
+    "tts_input": "I",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "K",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/k.wav",
+    "tts_input": "k",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "K",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/k.wav",
+    "tts_input": "k",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "K",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/k.wav",
+    "tts_input": "K",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "K",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/k.wav",
+    "tts_input": "ka",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "L",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/l.wav",
+    "tts_input": "l",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "L",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/l.wav",
+    "tts_input": "l",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "L",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/l.wav",
+    "tts_input": "L",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "L",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/l.wav",
+    "tts_input": "e lờ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "M",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/m.wav",
+    "tts_input": "m",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "M",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/m.wav",
+    "tts_input": "m",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "M",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/m.wav",
+    "tts_input": "M",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "M",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/m.wav",
+    "tts_input": "e mờ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "N",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/n.wav",
+    "tts_input": "n",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "N",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/n.wav",
+    "tts_input": "n",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "N",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/n.wav",
+    "tts_input": "N",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "N",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/n.wav",
+    "tts_input": "en nờ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "O",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/o.wav",
+    "tts_input": "o",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "O",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/o.wav",
+    "tts_input": "o",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "O",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/o.wav",
+    "tts_input": "O",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ô",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/oo.wav",
+    "tts_input": "ô",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ô",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/oo.wav",
+    "tts_input": "ô",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ô",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/oo.wav",
+    "tts_input": "Ô",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ơ",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/ow.wav",
+    "tts_input": "ơ",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ơ",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/ow.wav",
+    "tts_input": "ơ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ơ",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/ow.wav",
+    "tts_input": "Ơ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "P",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/p.wav",
+    "tts_input": "p",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "P",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/p.wav",
+    "tts_input": "p",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "P",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/p.wav",
+    "tts_input": "P",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "P",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/p.wav",
+    "tts_input": "pê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Q",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/q.wav",
+    "tts_input": "q",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Q",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/q.wav",
+    "tts_input": "q",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Q",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/q.wav",
+    "tts_input": "Q",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Q",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/q.wav",
+    "tts_input": "quy",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "R",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/r.wav",
+    "tts_input": "r",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "R",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/r.wav",
+    "tts_input": "r",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "R",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/r.wav",
+    "tts_input": "R",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "R",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/r.wav",
+    "tts_input": "e rờ",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "S",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/s.wav",
+    "tts_input": "s",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "S",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/s.wav",
+    "tts_input": "s",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "S",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/s.wav",
+    "tts_input": "S",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "S",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/s.wav",
+    "tts_input": "ét xì",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "T",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/t.wav",
+    "tts_input": "t",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "T",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/t.wav",
+    "tts_input": "t",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "T",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/t.wav",
+    "tts_input": "T",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "T",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/t.wav",
+    "tts_input": "tê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "U",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/u.wav",
+    "tts_input": "u",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "U",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/u.wav",
+    "tts_input": "u",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "U",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/u.wav",
+    "tts_input": "U",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ư",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/uw.wav",
+    "tts_input": "ư",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ư",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/uw.wav",
+    "tts_input": "ư",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Ư",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/uw.wav",
+    "tts_input": "Ư",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "V",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/v.wav",
+    "tts_input": "v",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "V",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/v.wav",
+    "tts_input": "v",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "V",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/v.wav",
+    "tts_input": "V",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "V",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/v.wav",
+    "tts_input": "vê",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "X",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/x.wav",
+    "tts_input": "x",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "X",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/x.wav",
+    "tts_input": "x",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "X",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/x.wav",
+    "tts_input": "X",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "X",
+    "variant": "refined_name",
+    "path": "assets/alphabet_benchmark/refined_name/x.wav",
+    "tts_input": "ích xì",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Y",
+    "variant": "baseline_lower",
+    "path": "assets/alphabet_benchmark/baseline_lower/y.wav",
+    "tts_input": "y",
+    "speaking_rate": 0.9,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Y",
+    "variant": "refined_lower",
+    "path": "assets/alphabet_benchmark/refined_lower/y.wav",
+    "tts_input": "y",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "character": "Y",
+    "variant": "refined_upper",
+    "path": "assets/alphabet_benchmark/refined_upper/y.wav",
+    "tts_input": "Y",
+    "speaking_rate": 0.72,
+    "provider": "Piper",
+    "voice": "vi_VN-vais1000-medium",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "comparison": "a_aw_aa",
+    "expected_characters": [
+      "A",
+      "Ă",
+      "Â"
+    ],
+    "path": "assets/alphabet_benchmark/comparisons/a_aw_aa.wav",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "comparison": "e_ee",
+    "expected_characters": [
+      "E",
+      "Ê"
+    ],
+    "path": "assets/alphabet_benchmark/comparisons/e_ee.wav",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "comparison": "o_oo_ow",
+    "expected_characters": [
+      "O",
+      "Ô",
+      "Ơ"
+    ],
+    "path": "assets/alphabet_benchmark/comparisons/o_oo_ow.wav",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "comparison": "u_uw",
+    "expected_characters": [
+      "U",
+      "Ư"
+    ],
+    "path": "assets/alphabet_benchmark/comparisons/u_uw.wav",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  },
+  {
+    "comparison": "d_dd",
+    "expected_characters": [
+      "D",
+      "Đ"
+    ],
+    "path": "assets/alphabet_benchmark/comparisons/d_dd.wav",
+    "human_review_status": "HUMAN_REVIEW_PENDING"
+  }
+]
