@@ -1,5 +1,0 @@
-# Backend foundation deployment (mock only)
-
-The Compose stack in `deploy/compose.yaml` starts a FastAPI service and a separate queue worker using persistent SQLite volume. The provider is **MockZaloProvider**; no real Zalo message is sent. The API binds `127.0.0.1:8000` on the host. Do not expose it publicly without TLS reverse proxy, rate limits, monitored backups and a verified Zalo webhook/auth adapter.
-
-Copy `.env.example` to `.env` at repository root and set distinct, random `BB_DEVICE_TOKEN` and `BB_ADMIN_TOKEN` (at least 16 characters each). Keep `.env` private. Build/test locally with `uv sync --project backend --extra test`, `uv run --project backend --extra test python -m pytest backend/tests -q --basetemp backend/.pytest-run-local -p no:cacheprovider`. For a local Compose trial: `docker compose -f deploy/compose.yaml up --build` after filling `.env`; this repository has **not** deployed a server. `/health` returns `provider: MOCK ONLY`. The worker marks interrupted `SUBMITTING` rows `UNKNOWN` on startup and never retries those automatically.

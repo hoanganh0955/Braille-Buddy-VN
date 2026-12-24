@@ -1,6 +1,0 @@
-{
-  "schema": 1,
-  "pcm": "s16le",
-  "sample_rate_hz": 16000,
-  "channels": 1
-}

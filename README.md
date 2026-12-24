@@ -4,20 +4,16 @@ Thiết bị giúp người khiếm thị học chữ nổi tiếng Việt, luy�
 
 > **Bản thử nghiệm, chưa nghiệm thu** (`production_ready=false`). Bảng ký hiệu đã đối chiếu với Thông tư 15/2019/TT-BGDĐT nhưng chưa có giáo viên chữ nổi duyệt.
 
-- Hướng dẫn sử dụng: [PDF](docs/Huong_dan_su_dung_Braille_Buddy.pdf) · [Word](docs/Huong_dan_su_dung_Braille_Buddy.docx)
-- Trạng thái mới nhất: cuối [docs/SESSION_HANDOFF.md](docs/SESSION_HANDOFF.md)
-
-## Chức năng
-
-- **Học và luyện tập:** 29 chữ cái, 6 bài, lưu tiến độ, không cần mạng.
-- **Tin nhắn Zalo qua bot:** nghe tin chữ và tin thoại, chọn người nhận, soạn có dấu thanh, nghe lại rồi mới gửi.
-- **Mã PIN 6 số:** tự khóa, đổi mã, đặt lại khi quên mà vẫn giữ Wi-Fi.
-
-Chưa có: số, dấu câu và chữ hoa trong tin nhắn. Tin nhóm Zalo đã có trong máy chủ nhưng chưa kiểm thử thật. Thiết bị không có micro và không gọi điện.
+| Thư mục | Nội dung |
+| --- | --- |
+| `firmware/` | Mã nguồn cho ESP32-S3; file chính là `BrailleBuddyVN/BrailleBuddyVN.ino` |
+| `sdcard_gtts_dev_v5/` | Bài học và 99 tệp âm thanh cho thẻ microSD; thiếu thẻ này thiết bị không đọc bài được |
+| `backend/` | Máy chủ nhắn tin (FastAPI, SQLite, Zalo Bot) |
+| `tools/` | Build firmware, chạy máy chủ, nạp Wi-Fi và cấu hình máy chủ vào thiết bị |
 
 ## Nối dây: GPIO Revision 9.2
 
-Nguồn chuẩn là [firmware/BrailleConfig.h](firmware/BrailleConfig.h). Một số tài liệu cũ trong `docs/` còn ghi các revision trước, không dùng để nối dây.
+Nguồn chuẩn là [firmware/BrailleConfig.h](firmware/BrailleConfig.h).
 
 | Linh kiện | Chân ESP32-S3 |
 | --- | --- |
@@ -30,44 +26,42 @@ Nguồn chuẩn là [firmware/BrailleConfig.h](firmware/BrailleConfig.h). Một 
 
 Nút nối giữa chân GPIO và GND. Không dùng GPIO 3, 35–38, 45, 48.
 
-### Nguồn điện
-
-- ESP32 lấy điện qua cổng Type-C. HW-131 chỉ nuôi các linh kiện. GND nối chung, **không nối hai cực dương với nhau**.
+- ESP32 lấy điện qua cổng Type-C, HW-131 chỉ nuôi các linh kiện. GND nối chung, **không nối hai cực dương với nhau**.
 - Bật ESP32 trước rồi mới bật HW-131; khi tắt thì làm ngược lại. Ngắt mọi nguồn trước khi đổi dây.
-- **Không nuôi ESP32 bằng pin 9V qua HW-131:** đã thử, ESP32 kẹt khi khởi động và đèn nguồn nhấp nháy. Dùng nguồn 5V từ 2A đang được đề xuất nhưng chưa kiểm thử.
+- **Không nuôi ESP32 bằng pin 9V qua HW-131:** đã thử, ESP32 kẹt khi khởi động.
 
-## Build và kiểm thử
+## Firmware
 
-Cần Windows, Arduino IDE với ESP32 Core 3.3.11, Python và `g++`. Board: ESP32-S3-N16R8.
+Cần Windows, Arduino IDE với ESP32 Core 3.3.11 và các thư viện Adafruit SSD1306 2.5.17, Adafruit GFX 1.12.6, Adafruit BusIO 1.17.4. Board: ESP32-S3-N16R8.
 
 ```powershell
-# Test trên máy tính (C++ và Python)
-powershell -ExecutionPolicy Bypass -File tools\run_host_tests.ps1
-
-# Build firmware, không nạp vào board
-powershell -ExecutionPolicy Bypass -File tools\build_integration_diagnostics_usb.ps1
 powershell -ExecutionPolicy Bypass -File tools\build_master_usb.ps1
 ```
 
-Lệnh build đầu tạo bảng phân vùng tham chiếu mà lệnh thứ hai dùng để đối chiếu; chỉ cần chạy một lần sau khi tải repo. Quy tắc nạp firmware an toàn nằm trong [AGENTS.md](AGENTS.md).
+Lệnh này chỉ build và kiểm tra, không nạp vào board. File kết quả nằm trong `hardware\diagnostics\artifacts\`.
 
-## Thẻ SD
+**Cập nhật thiết bị đang dùng:** chỉ ghi phần ứng dụng vào `0x10000` bằng `esptool`, sau khi kiểm tra đúng board và bảng phân vùng. Không bấm Upload trong Arduino IDE và không xóa toàn bộ flash: các cách đó ghi đè bootloader, bảng phân vùng hoặc dữ liệu đã lưu.
 
-Gói đang dùng là `sdcard_gtts_dev_v5/` (99 WAV): chép toàn bộ nội dung vào thư mục gốc của thẻ FAT32. Các gói cũ hơn được giữ để quay lại phiên bản trước. Giọng đọc tạo bằng gTTS, quyền sử dụng khi phát hành chưa được xác nhận.
+Chép toàn bộ nội dung `sdcard_gtts_dev_v5/` vào thư mục gốc của thẻ FAT32. Giọng đọc tạo bằng gTTS, quyền sử dụng khi phát hành chưa được xác nhận.
 
 ## Máy chủ nhắn tin
 
-`tools/lan_backend.py` chạy máy chủ thử nghiệm trong mạng nội bộ, kết nối với Zalo Bot. Cách nạp Wi-Fi và kết nối máy chủ vào thiết bị: [docs/PROVISIONING.md](docs/PROVISIONING.md).
+Cần `uv` và `ffmpeg`. Máy tính và thiết bị dùng chung mạng nội bộ. Chạy từ thư mục gốc của repo:
 
-Tên người gửi, tin chữ và bản nháp được gửi tới Google để tạo giọng đọc. **Không đưa Bot Token, mật khẩu Wi-Fi hoặc mã PIN vào mã nguồn, thẻ SD hay repo này.**
+```powershell
+# 1. Một lần: tạo chứng chỉ, token thiết bị và cơ sở dữ liệu trong %LOCALAPPDATA%
+uv run --no-project --python 3.13 --with fastapi --with uvicorn --with cryptography --with gTTS==2.5.4 python tools/lan_backend.py init
 
-## Cấu trúc
+# 2. Một lần: lưu Bot Token của Zalo, mã hóa theo tài khoản Windows
+powershell -ExecutionPolicy Bypass -File tools\set_zalo_token.ps1
 
-| Thư mục | Nội dung |
-| --- | --- |
-| `firmware/` | Firmware chính |
-| `backend/`, `tools/` | Máy chủ, công cụ build, âm thanh và nạp cấu hình |
-| `tests/` | Test chạy trên máy tính |
-| `hardware/` | Danh sách linh kiện và firmware chẩn đoán |
-| `docs/` | Tài liệu và kết quả kiểm thử |
-| `legacy/` | Mã nguồn gốc, giữ nguyên |
+# 3. Chạy máy chủ (Ctrl+C để dừng)
+uv run --no-project --python 3.13 --with fastapi --with uvicorn --with cryptography --with gTTS==2.5.4 python tools/lan_backend.py serve --zalo --zalo-send
+```
+
+- `--zalo` nhận tin thật; `--zalo-send` gửi tin thật tới người nhận sau khi người dùng xác nhận trên thiết bị. Bỏ hai tùy chọn này để chạy thử không cần Zalo.
+- Người nhắn lần đầu phải được duyệt: thay `serve ...` bằng `contacts` để xem danh sách, `allow <mã>` để duyệt. Với nhóm chat, thêm `--name "Nhóm ..."`.
+- Nếu báo `refusing a non-private address` vì router dùng dải địa chỉ lạ, thêm `--allow-unusual-address` vào lệnh.
+- **Kết nối thiết bị:** nối USB, chạy `tools\provision_wifi.ps1` hoặc `tools\provision_backend.ps1` trước (thêm `-Port COMx` nếu không phải COM10), rồi trên thiết bị đăng nhập và giữ Submit 2 giây ở trang chủ để vào Cài đặt. Làm xong cả hai thì khởi động lại thiết bị.
+
+Tên người gửi, tin chữ và bản nháp được gửi tới Google để tạo giọng đọc. **Không đưa Bot Token, mật khẩu Wi-Fi hoặc mã PIN vào mã nguồn, thẻ SD hay repo này.** Bộ nhớ của ESP32 chưa mã hóa, nên người giữ thiết bị có thể đọc được cấu hình đã lưu.
