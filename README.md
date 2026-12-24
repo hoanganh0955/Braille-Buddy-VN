@@ -60,7 +60,7 @@ uv run --no-project --python 3.13 --with fastapi --with uvicorn --with cryptogra
 ```
 
 - `--zalo` nhận tin thật; `--zalo-send` gửi tin thật tới người nhận sau khi người dùng xác nhận trên thiết bị. Bỏ hai tùy chọn này để chạy thử không cần Zalo.
-- Người nhắn lần đầu phải được duyệt: thay `serve ...` bằng `contacts` để xem danh sách, `allow <mã>` để duyệt. Với nhóm chat, thêm `--name "Nhóm ..."`.
+- Người nhắn lần đầu phải được duyệt: thay `serve ...` bằng `contacts` để xem danh sách và tin đang chờ, `allow <mã>` để duyệt và chuyển các tin đó tới thiết bị. Tin chờ chỉ nằm trên máy tính, giữ 3 tin gần nhất mỗi người trong 7 ngày. Với nhóm chat, thêm `--name "Nhóm ..."`.
 - Nếu báo `refusing a non-private address` vì router dùng dải địa chỉ lạ, thêm `--allow-unusual-address` vào lệnh.
 - **Kết nối thiết bị:** nối USB, chạy `tools\provision_wifi.ps1` hoặc `tools\provision_backend.ps1` trước (thêm `-Port COMx` nếu không phải COM10), rồi trên thiết bị đăng nhập và giữ Submit 2 giây ở trang chủ để vào Cài đặt. Làm xong cả hai thì khởi động lại thiết bị.
 

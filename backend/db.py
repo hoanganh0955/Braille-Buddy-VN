@@ -52,6 +52,13 @@ def initialize(path: Path) -> None:
               message_id TEXT PRIMARY KEY REFERENCES messages(id),
               pcm BLOB NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS pending_messages (
+              seq INTEGER PRIMARY KEY AUTOINCREMENT,
+              contact_id TEXT NOT NULL REFERENCES contacts(id),
+              event_id TEXT NOT NULL UNIQUE,
+              body TEXT NOT NULL,
+              created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+            );
             CREATE INDEX IF NOT EXISTS messages_inbox ON messages(device_id,direction,seq);
             CREATE INDEX IF NOT EXISTS messages_queue ON messages(direction,status,seq);
         """)

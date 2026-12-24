@@ -171,13 +171,19 @@ def receive_zalo(state: Path, device_id: str) -> None:
     """Receive only. Sending is separate and needs --zalo-send."""
     import time
     sys.path.insert(0, str(ROOT))
-    from backend.zalo_bot import ZaloBot, ZaloBotError, ingest
+    from backend.zalo_bot import ZaloBot, ZaloBotError, contact_id_for, ingest, purge_pending
     bot = ZaloBot(read_zalo_token(state))
     while True:
         try:
             update = bot.next_update()
+            purge_pending(state / "trial.db")
             if update:
-                print("ZALO", ingest(state / "trial.db", device_id, update, download_voice), flush=True)
+                result = ingest(state / "trial.db", device_id, update, download_voice)
+                print("ZALO", result, flush=True)
+                if result == "needs_approval":  # who, but not what: see the contacts command
+                    message = update["message"]
+                    who = str(message["from"].get("display_name") or "")[:60]
+                    print("  CHO DUYET:", contact_id_for(message["chat"]), "|", printable(who), flush=True)
         except ZaloBotError as error:
             print(error, flush=True)
             if error.code == 401:
@@ -206,21 +212,35 @@ def send_queue(state: Path, real: bool) -> None:
         time.sleep(0.5)
 
 
+def printable(text: str) -> str:
+    """Strangers choose these characters: keep terminal control codes out."""
+    return "".join(c if c.isprintable() else " " for c in text)
+
+
 def contacts(state: Path, allow: str | None = None, name: str | None = None) -> None:
     sys.path.insert(0, str(ROOT))
     from backend.db import connect, initialize
-    initialize(state / "trial.db")
-    with connect(state / "trial.db") as db:
-        if allow:
-            if not db.execute("UPDATE contacts SET enabled=1 WHERE id=?", (allow,)).rowcount:
-                raise SystemExit("unknown contact")
-            if name:
-                from backend.zalo_bot import GROUP_PREFIX
-                if allow.startswith(GROUP_PREFIX) and not name.lower().startswith("nhóm"):
-                    name = "Nhóm " + name  # must always be heard: everybody there reads the reply
-                db.execute("UPDATE contacts SET display_name=? WHERE id=?", (name[:60], allow))
+    from backend.zalo_bot import GROUP_PREFIX, approve, purge_pending
+    path = state / "trial.db"
+    initialize(path)
+    purge_pending(path)
+    if allow:
+        if name and allow.startswith(GROUP_PREFIX) and not name.lower().startswith("nhóm"):
+            name = "Nhóm " + name  # must always be heard: everybody there reads the reply
+        delivered = approve(path, load(state)[0]["device_id"], allow, name[:60] if name else None)
+        if delivered is None:
+            raise SystemExit("unknown contact")
+        print(f"Đã duyệt {allow}. Chuyển {delivered} tin đang chờ tới thiết bị.")
+    with connect(path) as db:
         for row in db.execute("SELECT id,display_name,enabled FROM contacts ORDER BY id"):
-            print(row["id"], "|", row["display_name"], "|", "ALLOWED" if row["enabled"] else "WAITING")
+            print(row["id"], "|", printable(row["display_name"]), "|",
+                  "ALLOWED" if row["enabled"] else "WAITING")
+            if row["enabled"]:
+                continue
+            for held in db.execute("""SELECT datetime(created_at,'localtime') AS at,body
+                    FROM pending_messages WHERE contact_id=? ORDER BY seq""", (row["id"],)):
+                text = printable(held["body"])
+                print(f'    {held["at"]}  "{text[:300]}{"..." if len(text) > 300 else ""}"')
 
 
 def make_app(state: Path):

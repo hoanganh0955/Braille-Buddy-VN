@@ -32,6 +32,9 @@ OTHER_KINDS = {
 GROUP_PREFIX = "zalo-group-"  # a reply to such a contact is seen by the whole group
 PART_BYTES = 45 * 32000  # 45 s of 16 kHz mono PCM16; with the introduction below 60 s
 MAX_PARTS = 8
+MAX_PENDING = 3  # latest messages kept per contact that waits for approval
+PENDING_DAYS = 7
+PENDING_VOICE = "Đã gửi một tin thoại trước khi được duyệt. Hãy nhờ người gửi gửi lại."
 
 
 class ZaloBotError(Exception):
@@ -99,6 +102,38 @@ def _clean(value: object, maximum: int) -> str:
     return "".join(c if ord(c) >= 32 else " " for c in text).strip()[:maximum]
 
 
+def contact_id_for(chat: dict) -> str:
+    prefix = GROUP_PREFIX if chat["chat_type"] == "GROUP" else "zalo-"
+    return prefix + hashlib.sha256(chat["id"].encode()).hexdigest()[:12]
+
+
+def purge_pending(path: Path) -> None:
+    with connect(path) as db:
+        db.execute("DELETE FROM pending_messages WHERE created_at<=datetime('now',?)",
+                   (f"-{PENDING_DAYS} days",))
+
+
+def approve(path: Path, device_id: str, contact_id: str, name: str | None = None) -> int | None:
+    """Allow a contact and deliver what it wrote while waiting; None if unknown."""
+    purge_pending(path)
+    with connect(path) as db:
+        db.execute("BEGIN IMMEDIATE")
+        if not db.execute("UPDATE contacts SET enabled=1 WHERE id=?", (contact_id,)).rowcount:
+            return None
+        if name:
+            db.execute("UPDATE contacts SET display_name=? WHERE id=?", (name, contact_id))
+        rows = db.execute("SELECT event_id,body FROM pending_messages WHERE contact_id=? ORDER BY seq",
+                          (contact_id,)).fetchall()
+        for row in rows:
+            db.execute("""INSERT OR IGNORE INTO messages
+                (id,direction,device_id,contact_id,body,status,event_id)
+                VALUES(?,'IN',?,?,?,'UNREAD',?)""",
+                       (hashlib.sha256(row["event_id"].encode()).hexdigest()[:32], device_id,
+                        contact_id, row["body"], row["event_id"]))
+        db.execute("DELETE FROM pending_messages WHERE contact_id=?", (contact_id,))
+    return len(rows)
+
+
 def ingest(path: Path, device_id: str, update: dict,
            voice: Callable[[str], bytes] | None = None) -> str:
     """Store one update; return what happened, without any private content.
@@ -106,8 +141,9 @@ def ingest(path: Path, device_id: str, update: dict,
     voice downloads a voice note and returns PCM16. Long notes become several
     messages, because the device holds at most 60 s at a time.
 
-    A stranger can write to a bot. They become a disabled contact for the owner to
-    review and their text is discarded, not stored or read out.
+    A stranger can write to a bot. They become a disabled contact, and their latest
+    texts wait on this PC for the owner to review: nothing reaches the device or the
+    speech service, and no attachment is downloaded, before approval.
     """
     message = update.get("message")
     if not isinstance(message, dict):
@@ -122,7 +158,7 @@ def ingest(path: Path, device_id: str, update: dict,
     # Zalo passes on only group messages that mention the bot or answer it, and it
     # gives no group name, so the owner names the group when allowing it.
     group = chat["chat_type"] == "GROUP"
-    contact_id = (GROUP_PREFIX if group else "zalo-") + hashlib.sha256(chat_id.encode()).hexdigest()[:12]
+    contact_id = contact_id_for(chat)
     writer = _clean(sender.get("display_name"), 60)
     name = "Nhóm chat" if group else writer
     event = update.get("event_name")
@@ -134,11 +170,20 @@ def ingest(path: Path, device_id: str, update: dict,
         if caption and event in ("message.image.received", "message.link.received"):
             body += f" Kèm lời nhắn: {caption}"
     with connect(path) as db:
+        db.execute("BEGIN IMMEDIATE")  # approval must not slip in before the text is held
         db.execute("""INSERT INTO contacts(id,oa_uid,enabled,display_name) VALUES(?,?,0,?)
             ON CONFLICT(id) DO UPDATE SET display_name=
                 CASE WHEN ? THEN display_name ELSE excluded.display_name END""",
                    (contact_id, chat_id, name, group))
         if not db.execute("SELECT enabled FROM contacts WHERE id=?", (contact_id,)).fetchone()[0]:
+            held = PENDING_VOICE if event == "message.voice.received" else body
+            if group:
+                held = f"{writer or 'Một thành viên'} nhắn: {held}"
+            db.execute("INSERT OR IGNORE INTO pending_messages(contact_id,event_id,body) VALUES(?,?,?)",
+                       (contact_id, "zalo-" + message_id, held))
+            db.execute("""DELETE FROM pending_messages WHERE contact_id=? AND seq NOT IN
+                (SELECT seq FROM pending_messages WHERE contact_id=? ORDER BY seq DESC LIMIT ?)""",
+                       (contact_id, contact_id, MAX_PENDING))
             return "needs_approval"
         if db.execute("SELECT 1 FROM messages WHERE event_id=?", ("zalo-" + message_id,)).fetchone():
             return "duplicate"
