@@ -753,3 +753,9 @@ Thay cho bản `D96BD24F...` (chưa từng nạp). `PinKdf.h`/`ShaHardware.h`: v
 - Nguyên nhân NOT_VERIFIED. Chưa biết HW-131 có nối vào 5V/3V3 của ESP32 không, và HW-131 lấy điện từ đâu. Hai giả thuyết: (a) có nối: nguồn sụt khi khởi động/Wi-Fi; (b) không nối: ESP32 bị cấp ngược yếu qua chân tín hiệu.
 - Không lặp lại cấu hình này. Cấu hình đề xuất: sạc USB 5V >= 2A vào cổng Type-C ESP32, HW-131 chỉ nuôi ngoại vi như cũ, GND chung, không nối cực dương.
 - Người dùng bổ sung: cáp USB từ cổng USB của HW-131 sang Type-C ESP32, không có dây 5V/3V3 nào khác; HW-131 dùng pin 9V Panasonic Alkaline qua jack tròn; đèn đỏ trên ESP32 và LED GPIO7 cùng nhấp nháy. Loại giả thuyết (b). Nguyên nhân rất có khả năng: pin 9V sụt áp dưới tải, ESP32 khởi động lại liên tục; chưa đo điện áp nên vẫn NOT_VERIFIED. Bước kế: ESP32 dùng sạc 5V >= 2A, HW-131 (ngoại vi) dùng adapter 9V 1A.
+
+## Checkpoint 2026-12-24: đưa lên GitHub
+
+- Repo riêng của dự án (không còn dùng git ở thư mục home): `hoanganh0955/Braille-Buddy-VN`, private, nhánh `main`. Commit/push chỉ khi người dùng yêu cầu.
+- Không đưa lên: `hardware/diagnostics/logs`, `artifacts` (bản rollback chỉ có trên máy), đề cương nhóm, zip bàn giao, file build, âm thanh trung gian.
+- README viết lại theo GPIO Revision 9.2 và tình trạng hiện tại.
